@@ -1,0 +1,8 @@
+es/upsa/dasi/domain/excep/ConstraintViolationException.class
+es/upsa/dasi/domain/excep/EntityNotFoundException.class
+es/upsa/dasi/domain/excep/AppException.class
+es/upsa/dasi/domain/entities/Coche$CocheBuilder.class
+es/upsa/dasi/domain/entities/Coche.class
+es/upsa/dasi/domain/entities/Marca$MarcaBuilder.class
+es/upsa/dasi/domain/entities/Marca.class
+es/upsa/dasi/domain/excep/NonControledSQLException.class
